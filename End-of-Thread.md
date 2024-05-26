@@ -1,6 +1,6 @@
 Thank you for sifting through this 😄 
 
-
+``` mermaid
 graph TD;
     A[Заглавие 1] --> B[Подзаглавие 1];
     A --> C[Подзаглавие 2];
@@ -19,6 +19,7 @@ graph TD;
     A --> P[Изборна част];
     B --> P;
     C --> P;
+```
 
 see [how to change output](https://github.com/markdown-it/markdown-it-emoji#change-output) with twemoji.
 
