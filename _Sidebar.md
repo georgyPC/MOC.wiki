@@ -1,7 +1,7 @@
 [Home](https://github.com/georgyPC/MOC/wiki/) \
 [1.ipconfig](https://github.com/georgyPC/MOC/wiki/Ip-config)\
 [2.netstat](https://github.com/georgyPC/MOC/wiki/netstat)\
-[3.ipconfig](https://github.com/georgyPC/MOC/wiki/Ip-config)\
+[3.ping](https://github.com/georgyPC/MOC/wiki/ping)\
 [4.ipconfig](https://github.com/georgyPC/MOC/wiki/Ip-config)\
 [5.ipconfig](https://github.com/georgyPC/MOC/wiki/Ip-config)\
 [6.ipconfig](https://github.com/georgyPC/MOC/wiki/Ip-config)\
