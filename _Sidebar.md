@@ -9,4 +9,4 @@
 [8.ipconfig](https://github.com/georgyPC/MOC/wiki/Ip-config)\
 [9.ipconfig](https://github.com/georgyPC/MOC/wiki/Ip-config)\
 [10.ipconfig](https://github.com/georgyPC/MOC/wiki/Ip-config)\
-[11. EoT](https://github.com/georgyPC/MOC/wiki/Ip-config)\
+[11. EoT](https://github.com/georgyPC/MOC/wiki/Ip-config)
