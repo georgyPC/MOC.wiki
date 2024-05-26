@@ -1,5 +1,25 @@
 Thank you for sifting through this 😄 
 
+
+graph TD;
+    A[Заглавие 1] --> B[Подзаглавие 1];
+    A --> C[Подзаглавие 2];
+    B --> D[Подподзаглавие 1];
+    C --> E[Подподзаглавие 2];
+    E --> F[Списък];
+    E --> G[Таблица];
+    F --> H[Елемент 1];
+    F --> I[Елемент 2];
+    G --> J[Ред 1];
+    G --> K[Ред 2];
+    J --> L[Колона 1];
+    J --> M[Колона 2];
+    K --> N[Колона 1];
+    K --> O[Колона 2];
+    A --> P[Изборна част];
+    B --> P;
+    C --> P;
+
 see [how to change output](https://github.com/markdown-it/markdown-it-emoji#change-output) with twemoji.
 
 ### [Subscript](https://github.com/markdown-it/markdown-it-sub) / [Superscript](https://github.com/markdown-it/markdown-it-sup)
