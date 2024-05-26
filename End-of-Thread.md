@@ -1,5 +1,7 @@
 Thank you for sifting through this 😄 
 
+see [how to change output](https://github.com/markdown-it/markdown-it-emoji#change-output) with twemoji.
+
 ### [Subscript](https://github.com/markdown-it/markdown-it-sub) / [Superscript](https://github.com/markdown-it/markdown-it-sup)
 
 - 19^th^
